@@ -106,5 +106,4 @@ python S4_gmm_plot.py
 The plot overlays the fitted Gaussian components on a histogram of zircon ages. Gray bands show ±2σ bootstrap uncertainty around each population mean.
 
 ## Reproducibility
-
-Archive the original workbooks, script revision, configuration settings and outputs together. Record the Python and package versions with `python --version` and `python -m pip freeze > environment.txt`. The original guide does not specify random seeds for bootstrap resampling or training splits, so repeated runs may differ numerically.
+Bootstrap resampling and random partitioning of the synthetic datasets into training and testing subsets may introduce minor numerical differences between runs. To ensure identical random sampling across repeated analyses, fixed random seeds should be used.
